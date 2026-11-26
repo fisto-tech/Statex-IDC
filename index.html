@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statex IDC</title>
+    <link rel="icon" href="./global assets/Images/logo.svg">
+    <!-- <title>Statex IDC</title>/ -->
+	<!-- <meta name="description" content="">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="">
+    <meta name="twitter:description" content="">
+    <meta name="twitter:image" content=""> -->
+    <title></title>
+
+<meta name="description"
+      content="">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title"
+      content="">
+
+<meta name="twitter:description"
+      content="">
+
+<meta name="twitter:image"
+      content="./global assets/Images/logo.svg">
+    <link rel="icon" href="./global assets/Images/logo.svg">
+    <link rel="preload" href="./global assets/Images/logo.svg" as="image" type="image/svg+xml" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        @media screen and (min-width: 992px) {
+            body {
+                overflow: hidden;
+            }
+        }
+
+        #content {
+            width: 100%;
+            margin: 0 auto;
+            visibility: hidden;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        #content.visible {
+            visibility: visible;
+            opacity: 1;
+        }
+
+        #content object {
+            width: 100%;
+            height: 100%;
+            border: none;
+            min-height: 90vh;
+        }
+        /* ==================== STATEX MINIMAL LUXURY WHITE PRELOADER (LOGO + SPARKLE + PROGRESS LINE) ==================== */
+        #preloader {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+            background:
+                radial-gradient(ellipse 60% 45% at 50% 46%, rgba(230, 30, 42, 0.03) 0%, rgba(255, 255, 255, 0) 70%),
+                #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 99999999999;
+            overflow: hidden;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: #0f172a;
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .preloader-card {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 380px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 34px;
+        }
+
+        /* Logo Showcase with Smooth Float + Sparkles + Light Sweep */
+        .logo-stage {
+            position: relative;
+            width: 240px;
+            max-width: 72vw;
+            height: 98px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .logo-stage::after {
+            content: "";
+            position: absolute;
+            inset: -20%;
+            background: linear-gradient(
+                115deg,
+                transparent 36%,
+                rgba(212, 175, 55, 0.16) 45%,
+                rgba(255, 255, 255, 0.92) 50%,
+                rgba(212, 175, 55, 0.16) 55%,
+                transparent 64%
+            );
+            transform: translateX(-130%);
+            pointer-events: none;
+            z-index: 4;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .logo-stage::after {
+                animation: logoSheen 4.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+            }
+        }
+
+        @keyframes logoSheen {
+            0% { transform: translateX(-130%); }
+            77%, 100% { transform: translateX(130%); }
+        }
+
+        /* Crisp 4-point sparkle accents around the logo (staggered cadence) */
+        .logo-sparkle {
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            pointer-events: none;
+            z-index: 5;
+            opacity: 0;
+            transform: scale(0.35) rotate(0deg);
+            color: #d4af37;
+        }
+
+        .logo-sparkle-1 { top: 8px; right: 16px; width: 15px; height: 15px; color: #e61e2a; }
+        .logo-sparkle-2 { bottom: 10px; left: 18px; width: 12px; height: 12px; color: #d4af37; }
+        .logo-sparkle-3 { top: 18px; left: 32px; width: 10px; height: 10px; color: #0f172a; }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .logo-sparkle-1 { animation: sparkleTwinkle 3.8s ease-in-out 0.2s infinite; }
+            .logo-sparkle-2 { animation: sparkleTwinkle 3.8s ease-in-out 1.4s infinite; }
+            .logo-sparkle-3 { animation: sparkleTwinkle 3.8s ease-in-out 2.5s infinite; }
+        }
+
+        @keyframes sparkleTwinkle {
+            0%, 100% { opacity: 0; transform: scale(0.35) rotate(0deg); }
+            35% { opacity: 0.9; transform: scale(1.05) rotate(45deg); }
+            65% { opacity: 0; transform: scale(0.35) rotate(90deg); }
+        }
+
+        .preloader-logo-img {
+            position: relative;
+            z-index: 2;
+            width: 210px;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+            display: block;
+            user-select: none;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .preloader-logo-img {
+                animation: logoSmoothFloat 3.6s ease-in-out infinite;
+            }
+        }
+
+        @keyframes logoSmoothFloat {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-4px) scale(1.018); }
+        }
+
+        /* Minimal Progress Line + Editorial Percentage */
+        .luxury-progress-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .loader-header-row {
+            width: 100%;
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .loader-brand-label {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #334155;
+        }
+
+        .loader-percent-row {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 2px;
+            line-height: 1;
+        }
+
+        .loader-percent-value {
+            font-size: 36px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            font-variant-numeric: tabular-nums;
+            color: #0f172a;
+        }
+
+        .loader-percent-symbol {
+            font-size: 18px;
+            font-weight: 800;
+            color: #E61E2A;
+        }
+
+        /* Sleek Hairline <progress> Track */
+        .progress-line-shell {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            border-radius: 999px;
+        }
+
+        progress.loader-progress-bar {
+            --progress-bar-radius: 999px;
+            --progress-bar-track: #e2e8f0;
+            --progress-bar-fill: linear-gradient(90deg, #0f172a 0%, #991b1b 55%, #E61E2A 100%);
+            appearance: none;
+            border: 0 solid;
+            width: 100%;
+            height: 3px;
+            border-radius: var(--progress-bar-radius);
+            background: var(--progress-bar-track);
+            overflow: clip;
+            display: block;
+        }
+
+        progress.loader-progress-bar::-webkit-progress-bar {
+            background: transparent;
+        }
+
+        progress.loader-progress-bar::-webkit-progress-value {
+            background: var(--progress-bar-fill);
+            border-radius: var(--progress-bar-radius);
+        }
+
+        progress.loader-progress-bar::-moz-progress-bar {
+            background: var(--progress-bar-fill);
+            border-radius: var(--progress-bar-radius);
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            progress.loader-progress-bar::-webkit-progress-value {
+                transition: inline-size 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+            }
+            progress.loader-progress-bar::-moz-progress-bar {
+                transition: inline-size 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+            }
+        }
+
+        /* Subtle light pulse sliding over progress line */
+        .progress-line-glint {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 34%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.78), transparent);
+            transform: translateX(-100%);
+            pointer-events: none;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .progress-line-glint {
+                animation: lineGlint 3.2s ease-in-out infinite;
+            }
+        }
+
+        @keyframes lineGlint {
+            0% { transform: translateX(-120%); }
+            68%, 100% { transform: translateX(340%); }
+        }
+
+        @media (forced-colors: active) {
+            progress.loader-progress-bar {
+                forced-color-adjust: none;
+                --progress-bar-fill: Highlight;
+                --progress-bar-track: Canvas;
+                border: 1px solid CanvasText;
+            }
+        }
+
+        .loader-meta-row {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #475569;
+        }
+
+        .loader-status-text {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #334155;
+        }
+
+        .status-line-accent {
+            width: 14px;
+            height: 1.5px;
+            background: #E61E2A;
+            transform-origin: left center;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .status-line-accent {
+                animation: lineBreathe 1.6s ease-in-out infinite;
+            }
+        }
+
+        @keyframes lineBreathe {
+            0%, 100% { transform: scaleX(0.5); opacity: 0.55; }
+            50% { transform: scaleX(1); opacity: 1; }
+        }
+
+        .fade-out {
+            opacity: 0 !important;
+            transform: translateY(-8px);
+            pointer-events: none;
+        }
+
+        @media (max-width: 480px) {
+            .preloader-card {
+                max-width: calc(100vw - 36px);
+                gap: 28px;
+            }
+            .logo-stage {
+                width: 196px;
+                height: 84px;
+            }
+            .preloader-logo-img {
+                width: 180px;
+            }
+            .loader-percent-value {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ==================== STATEX MINIMAL LUXURY WHITE PRELOADER ==================== -->
+    <div id="preloader" role="region" aria-label="Application loading">
+        <div class="preloader-card">
+            <div class="logo-stage">
+                <svg class="logo-sparkle logo-sparkle-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 1L14.6 9.4L23 12L14.6 14.6L12 23L9.4 14.6L1 12L9.4 9.4Z"/>
+                </svg>
+                <svg class="logo-sparkle logo-sparkle-2" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 1L14.6 9.4L23 12L14.6 14.6L12 23L9.4 14.6L1 12L9.4 9.4Z"/>
+                </svg>
+                <svg class="logo-sparkle logo-sparkle-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 1L14.6 9.4L23 12L14.6 14.6L12 23L9.4 14.6L1 12L9.4 9.4Z"/>
+                </svg>
+                <img src="./global assets/Images/logo.svg"
+                     alt="Statex Logo"
+                     class="preloader-logo-img" />
+            </div>
+
+            <div class="luxury-progress-section">
+                <div class="loader-header-row">
+                    <span class="loader-brand-label">Statex IDC</span>
+                    <div class="loader-percent-row" aria-hidden="true">
+                        <span class="loader-percent-value" id="loader-percent-num">01</span>
+                        <span class="loader-percent-symbol">%</span>
+                    </div>
+                </div>
+
+                <div class="progress-line-shell">
+                    <progress id="loaderProgressBar"
+                              class="loader-progress-bar"
+                              value="1"
+                              max="100"
+                              aria-label="Loading Statex IDC catalog"
+                              aria-valuetext="1%"></progress>
+                    <div class="progress-line-glint" aria-hidden="true"></div>
+                </div>
+
+                <div class="loader-meta-row">
+                    <span class="loader-status-text" id="loader-status-text" role="status" aria-live="polite">
+                        <span class="status-line-accent" aria-hidden="true"></span>
+                        <span id="loader-phase">Loading</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="content"></div>
+
+    <script>
+        const preloader = document.getElementById("preloader");
+        const contentDiv = document.getElementById("content");
+        const progressBar = document.getElementById("loaderProgressBar");
+        const percentNum = document.getElementById("loader-percent-num");
+        const phaseLabel = document.getElementById("loader-phase");
+
+        // ── State ────────────────────────────────────────────────────────────
+        let currentProgress  = 1;   // displayed value (animated)
+        let imageRatio       = 0;   // 0→1, actual loaded/total from child frame
+        let allImagesLoaded  = false; // true when assetsLoaded fires
+        let isFullyReady     = false; // true when contentReady fires (DOM ready)
+        let contentShown     = false;
+        let progressFrame    = null;
+
+        function getPhaseText(v) {
+            if (v >= 100) return "Ready";
+            if (v >= 85)  return "Finalizing";
+            return "Loading";
+        }
+
+        // ── Render ───────────────────────────────────────────────────────────
+        function renderProgress() {
+            const v = Math.min(100, Math.max(1, Math.floor(currentProgress)));
+
+            if (percentNum) {
+                percentNum.textContent = v < 10 ? `0${v}` : `${v}`;
+            }
+
+            if (progressBar) {
+                progressBar.value = v;
+                progressBar.setAttribute("aria-valuetext", `${v}%`);
+            }
+
+            if (phaseLabel) {
+                const nextPhase = getPhaseText(v);
+                if (phaseLabel.textContent !== nextPhase) {
+                    phaseLabel.textContent = nextPhase;
+                }
+            }
+        }
+        renderProgress();
+
+        // ── Target calculation ────────────────────────────────────────────────
+        // Maps the current state into the target % the animation should chase.
+        function getTarget() {
+            if (isFullyReady)     return 100;   // everything done → go to 100
+            if (allImagesLoaded)  return 99;    // images done, waiting for DOM → sit at 99
+            // 1 % → 90 % proportional to real image-load ratio
+            return Math.max(1, Math.min(90, Math.round(1 + imageRatio * 89)));
+        }
+
+        // ── Animation loop ────────────────────────────────────────────────────
+        function updateProgressLoop() {
+            if (contentShown) return;
+
+            const target = getTarget();
+
+            if (target >= 100) {
+                // Final sprint to 100
+                const step = Math.max(0.5, (100 - currentProgress) * 0.08);
+                currentProgress = Math.min(100, currentProgress + step);
+                renderProgress();
+                if (currentProgress >= 100) { showContent(); return; }
+
+            } else if (currentProgress < target) {
+                // Chase the target – speed varies by zone
+                const diff = target - currentProgress;
+
+                let speed;
+                if (currentProgress < 90) {
+                    // 1 → 90 : proportional to image loading, relatively quick chase
+                    speed = Math.max(0.05, diff * 0.12);
+                } else if (currentProgress < 95) {
+                    // 90 → 95 : slightly faster
+                    speed = Math.max(0.04, diff * 0.08);
+                } else {
+                    // 95 → 99 : very slow crawl
+                    speed = Math.max(0.005, diff * 0.02);
+                }
+                currentProgress = Math.min(target, currentProgress + speed);
+
+            } else if (!allImagesLoaded && currentProgress < 89) {
+                // Minimum crawl so bar is never frozen while images are in-flight
+                const crawl = currentProgress < 60 ? 0.08 : 0.03;
+                currentProgress = Math.min(89, currentProgress + crawl);
+
+            } else if (allImagesLoaded && !isFullyReady && currentProgress < 99) {
+                // Images done but DOM not signalled yet – drift very slowly to 99
+                currentProgress = Math.min(99, currentProgress + 0.01);
+            }
+            // else: sit exactly at target, no movement
+
+            renderProgress();
+            progressFrame = requestAnimationFrame(updateProgressLoop);
+        }
+
+        progressFrame = requestAnimationFrame(updateProgressLoop);
+
+        // ── Show content ──────────────────────────────────────────────────────
+        function showContent() {
+            if (contentShown) return;
+            contentShown = true;
+            contentDiv.classList.add("visible");
+            preloader.classList.add("fade-out");
+            setTimeout(() => { preloader.style.display = "none"; }, 950);
+        }
+
+        // ── Load iframe ───────────────────────────────────────────────────────
+        function load_home() {
+            const folderPath = 'For_Desc/index.html';
+            const height = window.innerWidth <= 480 ? '90.5vh' : '100vh';
+            contentDiv.innerHTML =
+                '<object type="text/html" data="' + folderPath +
+                '" style="width:100%;height:' + height + ';border:none;"></object>';
+
+            // Hard safety fallback – if child never signals, open after 60 s
+            setTimeout(() => { isFullyReady = true; }, 60000);
+        }
+
+        // ── Message listener ──────────────────────────────────────────────────
+        window.addEventListener("message", function (event) {
+            if (!event.data || !event.data.action) return;
+
+            // Actual image-load ratio from child frame (0 → 1)
+            if (event.data.action === "loadProgress") {
+                const ratio = Number(event.data.ratio);
+                if (Number.isFinite(ratio) && ratio >= 0) {
+                    imageRatio = Math.min(1, Math.max(imageRatio, ratio)); // never go backwards
+                }
+            }
+
+            // All images in child frame finished loading
+            if (event.data.action === "assetsLoaded") {
+                imageRatio     = 1;
+                allImagesLoaded = true;
+            }
+
+            // Child frame DOM / window fully ready
+            if (event.data.action === "contentReady") {
+                imageRatio      = 1;
+                allImagesLoaded = true;
+                isFullyReady    = true;
+            }
+
+            // Fullscreen toggle
+            if (event.data.action === "toggleFullscreen") {
+                if (!document.fullscreenElement) {
+                    contentDiv.requestFullscreen?.() || contentDiv.webkitRequestFullscreen?.();
+                } else {
+                    document.exitFullscreen?.();
+                }
+            }
+        });
+
+        window.onload = load_home;
+
+        // ── Keyboard navigation ───────────────────────────────────────────────
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowLeft' ||
+                e.key === 'ArrowDown'  || e.key === 'ArrowUp') {
+                e.preventDefault();
+            }
+            if (e.target.matches('input, textarea')) return;
+            const objectEl = document.querySelector('#content object');
+            if (!objectEl) return;
+            switch (e.key) {
+                case 'ArrowRight':
+                case 'ArrowDown':
+                    objectEl.contentWindow.postMessage({ action: 'flipNext' }, '*'); break;
+                case 'ArrowLeft':
+                case 'ArrowUp':
+                    objectEl.contentWindow.postMessage({ action: 'flipPrev' }, '*'); break;
+                case 'Home':
+                    objectEl.contentWindow.postMessage({ action: 'flipFirst' }, '*'); break;
+                case 'End':
+                    objectEl.contentWindow.postMessage({ action: 'flipLast' }, '*'); break;
+            }
+        });
+    </script>
+</body>
+</html>
+
