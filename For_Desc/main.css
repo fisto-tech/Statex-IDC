@@ -418,10 +418,15 @@
     /* Adjust flipbook position */
     .catalog-app {
         padding-top: 56px;
+        box-sizing: border-box;
     }
 
     #viewer {
-        margin-top: 0;
+        width: 96% !important;
+        height: calc(100vh - 80px) !important;
+        height: calc(100dvh - 80px) !important;
+        margin: 0 auto !important;
+        margin-top: 0 !important;
     }
 }
 

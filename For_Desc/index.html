@@ -346,26 +346,14 @@
             }
         }
 
-/* Mobile Phones */
+/* Mobile Phones - keep Turn.js desktop page proportions without fixed 354x504 distortion */
 @media screen and (max-width: 480px) {
   #flipbook {
     position: relative;
-    width: 354px;
-    height: 504px;
-    margin-left: 0px;
-    top: 15px !important;
-    left: 0px;
+    margin: auto;
     transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     transform: scale(1);
     transform-origin: center top;
-  }
-}
-
-/* Large-Height Mobile Phones */
-@media screen and (max-width: 480px) and (min-height: 800px) {
-  #flipbook {
-    top: 30px !important;
-    /* Add large-height mobile adjustments here */
   }
 }
     </style>
@@ -1236,23 +1224,55 @@
                     <!-- *******************************Front Page 5 Start *************************** -->
             <!-- <div>
                 <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
-                            class="gutter-shadow hidden shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
+                            class="gutter-shadow  shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
                 <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
-                            class="gutter-shadow  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
+                            class="gutter-shadow hidden  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
 
-                <img src="../global assets/Images/home-page/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
-                <img src="../global assets/Images/home-page/image-1.webp" alt="image"  class="absolute w-[35%] top-[3%] left-[40%] z-2"/> 
-                <img src="../global assets/Images/home-page/image-2.webp" alt="image"  class="absolute w-[47%] top-[12%] left-[9%] z-2"/> 
-                <img src="../global assets/Images/home-page/image-3.webp" alt="image"  class="absolute w-[60%] top-[35%] left-[22%] z-2"/>
-                <img src="../global assets/Images/logo.svg" alt="image"  class="absolute w-[35%] top-[28%] right-[1%] z-2"/> 
-                <img src="../global assets/Images/home-page/The-Guardian-for-Quality-Since-1985.svg" alt="image"  class="absolute w-[25%] top-[41%] right-[6%] z-2"/> 
-                <img src="../global assets/Images/home-page/statex-electronics-text.svg" alt="image"  class="absolute w-[55%] top-[78%] left-[5%] z-2"/> 
- 
-            </div> -->
+                <img src="../global assets/Images/products/yarn/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
+                <img src="../global assets/Images/products/yarn/our-yarn-solutions.svg" alt="our yarn solutions"  class="absolute w-[40%] top-[2%] right-[0%] z-2"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/combined-csp/combined-csp-text.svg" alt="auto trash"  class="absolute w-[40%] top-[9%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/combined-csp/product-image.webp" alt="Product-image"  class="absolute w-[28%] top-[7%] left-[-3%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[24%] left-[19%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[24%] left-[31%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[13%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/universal-csp/universal-csp-text.svg" alt="compact"  class="absolute w-[40%] top-[16%] left-[52%] z-3"/>                 
+                <img src="../global assets/Images/products/yarn/universal-csp/product-image.webp" alt="Product-image"  class="absolute w-[32%] top-[2%] right-[0%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[31%] left-[53%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[31%] left-[65%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[4%] z-2"/>
+                <img src="../global assets/Images/products/yarn/tensostate-junior/tensostate-junior-text.svg" alt="vegum"  class="absolute w-[40%] top-[39%] left-[7%] z-3"/>  
+                <img src="../global assets/Images/products/yarn/tensostate-junior/product-image.webp" alt="Product-image"  class="absolute w-[31%] top-[40%] left-[-5%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"   class="absolute w-[10%] top-[54%] left-[19%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[54%] left-[31%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[43%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/tensostate/tensostate-text.svg" alt="compact"  class="absolute w-[40%] top-[46%] left-[52%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/tensostate/product-image.webp" alt="Product-image"  class="absolute w-[30%] top-[40%] right-[-7%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[61%] left-[53%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[61%] left-[65%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/electronic-lea-strength/electronic-lea-strength-text.svg" alt="vegum"  class="absolute w-[40%] top-[69%] left-[7%] z-3"/>               
+                <img src="../global assets/Images/products/yarn/electronic-lea-strength/product-image.webp" alt="Product-image"  class="absolute w-[33%] top-[65%] left-[-8%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[84%] left-[19%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[84%] left-[31%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[73%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/mechanical-lea-strength/mechanical-lea-strength-text.svg" alt="compact"  class="absolute w-[40%] top-[76%] left-[52%] z-3"/>               
+                <img src="../global assets/Images/products/yarn/mechanical-lea-strength/product-image.webp" alt="Product-image"  class="absolute w-[35%] top-[67%] right-[-5%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[91%] left-[53%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[91%] left-[65%] z-3"/> 
+
+
+                <img src="../global assets/Images/products/yarn/page-no.svg" alt="page no"  class="absolute w-[80%] top-[96%] left-[0%] z-3"/>
+
+                    </div>   -->
                     <!-- *******************************Front Page 5 End *************************** -->
-          
-          
-            <div>
+          <div>
                 <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
                             class="gutter-shadow hidden shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
                 <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
@@ -1263,74 +1283,79 @@
                 <img src="../global assets/Images/products/bio-tech/bio-tech-instruments-text.svg" alt="bio-tech-instruments-text"  class="absolute w-[35%] top-[10%] left-[4%] z-2"/>
                 <img src="../global assets/Images/products/bio-tech/our-biotech-solutions.svg" alt="our-biotech-solutions"  class="absolute w-[40%] top-[28%] left-[4%] z-2"/> 
 
+                <!-- DNA/RNA EXTRACTOR HT-900 -->
+
                 <img src="../global assets/Images/products/bio-tech/Card-background.webp" alt=" card background-image"  class="absolute w-[42%] top-[37%] left-[3%] z-2"/> 
-                <img src="../global assets/Images/products/bio-tech/HT-900/HT-900-text.svg" alt="HT-900"  class="absolute w-[24%] top-[41%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/HT-900/HT-900-text.svg" alt="HT-900"  class="absolute w-[34%] top-[39.5%] left-[6%] z-3"/> 
                 <img src="../global assets/Images/products/bio-tech/HT-900/content.svg" alt="content"  class="absolute w-[25%] top-[46%] left-[7%] z-3"/> 
                 <img src="../global assets/Images/products/bio-tech/HT-900/Product-image.webp" alt="Product-image"  class="absolute w-[34%] top-[33%] left-[25%] z-3"/> 
-                <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[55%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[55%] left-[18%] z-3"/> 
+                <button type="button" data-product="DNA/RNA EXTRACTOR HT-900 (Fully automatic compact)" data-product-id="44"
+                    class="statex-video-btn absolute w-[10%] top-[55%] left-[7%] z-20  cursor-pointer" title="Watch Product Video">
+                    <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+                <button type="button" data-product="DNA/RNA EXTRACTOR HT-900 (Fully automatic compact)" data-product-id="44"
+                    data-svg="../global assets/Images/Popup-images/dna-rna-extractor-ht-900-fully-automatic-compact.svg"
+                    data-pdf="../global assets/PDF-files/dna-rna-extractor-ht-900-fully-automatic-compact.pdf"
+                    class="statex-svg-btn absolute w-[12%] top-[55%] left-[18%] z-20 cursor-pointer" title="View Product Details">
+                    <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
 
+                <!-- DNA/RNA EXTRACTOR HT-400 -->
                 <img src="../global assets/Images/products/bio-tech/Card-background.webp" alt=" card background-image"  class="absolute w-[42%] top-[45%] left-[52%] z-2"/> 
-                <img src="../global assets/Images/products/bio-tech/HT-400/HT-400-text.svg" alt="HT-400"  class="absolute w-[24%] top-[49%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/HT-400/HT-400-text.svg" alt="HT-400"  class="absolute w-[34%] top-[49%] left-[55%] z-3"/> 
                 <img src="../global assets/Images/products/bio-tech/HT-400/content.svg" alt="content"  class="absolute w-[25%] top-[54%] left-[56%] z-3"/> 
                 <img src="../global assets/Images/products/bio-tech/HT-400/Product-image.webp" alt="Product-image"  class="absolute w-[29%] top-[45%] left-[73%] z-3"/> 
-                <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[63%] left-[56%] z-3"/> 
-                <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[63%] left-[67%] z-3"/>
+                <button type="button" data-product="DNA/RNA EXTRACTOR HT-400 (Semi automatic compact)" data-product-id="45"
+                    class="statex-video-btn absolute w-[10%] top-[63%] left-[56%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="Watch Product Video">
+                    <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+                <button type="button" data-product="DNA/RNA EXTRACTOR HT-400 (Semi automatic compact)" data-product-id="45"
+                    data-svg="../global assets/Images/Popup-images/dna-rna-extractor-ht-400-semi-automatic-compact.svg"
+                    data-pdf="../global assets/PDF-files/dna-rna-extractor-ht-400-semi-automatic-compact.pdf"
+                    class="statex-svg-btn absolute w-[12%] top-[63%] left-[67%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="View Product Details">
+                    <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
 
+                <!-- Statex TissueLyser - Model 600 -->
                 <img src="../global assets/Images/products/bio-tech/Card-background.webp" alt=" card background-image"  class="absolute w-[40%] top-[65%] left-[4%] z-2"/> 
-                <img src="../global assets/Images/products/bio-tech/Model-600/Model-600-text.svg" alt="HT-900"  class="absolute w-[24%] top-[69%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/Model-600/Model-600-text.svg" alt="Model-600"  class="absolute w-[34%] top-[69%] left-[6%] z-3"/> 
                 <img src="../global assets/Images/products/bio-tech/Model-600/content.svg" alt="content"  class="absolute w-[25%] top-[74%] left-[7%] z-3"/> 
                 <img src="../global assets/Images/products/bio-tech/Model-600/Product-image.webp" alt="Product-image"  class="absolute w-[36%] top-[63%] left-[24%] z-3"/> 
-                <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[83%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[83%] left-[18%] z-3"/> 
+                <button type="button" data-product="Statex TissueLyser – Model 600 (Bead Beater Instrument)" data-product-id="46"
+                    class="statex-video-btn absolute w-[10%] top-[83%] left-[7%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="Watch Product Video">
+                    <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+                <button type="button" data-product="Statex TissueLyser – Model 600 (Bead Beater Instrument)" data-product-id="46"
+                    data-svg="../global assets/Images/Popup-images/statex-tissuelyser-model-600-bead-beater-instrument.svg"
+                    data-pdf="../global assets/PDF-files/statex-tissuelyser-model-600-bead-beater-instrument.pdf"
+                    class="statex-svg-btn absolute w-[12%] top-[83%] left-[18%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="View Product Details">
+                    <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
 
+                <!-- Fully Automatic Pipetting - 96 -->
                 <img src="../global assets/Images/products/bio-tech/Card-background.webp" alt=" card background-image"  class="absolute w-[40%] top-[70%] left-[52%] z-2"/> 
-                <img src="../global assets/Images/products/bio-tech/pipetting-96/pipetting-96-text.svg" alt="HT-400"  class="absolute w-[24%] top-[74%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/pipetting-96/pipetting-96-text.svg" alt="pipetting-96"  class="absolute w-[34%] top-[74%] left-[55%] z-3"/> 
                 <img src="../global assets/Images/products/bio-tech/pipetting-96/content.svg" alt="content"  class="absolute w-[25%] top-[79%] left-[56%] z-3"/> 
                 <img src="../global assets/Images/products/bio-tech/pipetting-96/Product-image.webp" alt="Product-image"  class="absolute w-[29%] top-[70%] left-[75%] z-3"/> 
-                <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[88%] left-[56%] z-3"/> 
-                <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[88%] left-[67%] z-3"/>
+                <button type="button" data-product="Fully Automatic Pipetting - 96" data-product-id="47"
+                    class="statex-video-btn absolute w-[10%] top-[88%] left-[56%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="Watch Product Video">
+                    <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+                <button type="button" data-product="Fully Automatic Pipetting - 96" data-product-id="47"
+                    data-svg="../global assets/Images/Popup-images/fully-automatic-pipetting-96.svg"
+                    data-pdf="../global assets/PDF-files/fully-automatic-pipetting-96.pdf"
+                    class="statex-svg-btn absolute w-[12%] top-[88%] left-[67%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="View Product Details">
+                    <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
 
                 <img src="../global assets/Images/products/bio-tech/page-no.svg" alt="view-details-button"  class="absolute w-[80%] top-[96%] right-[0%] z-3"/>
 
-            </div>
+                    </div>
+          
+         
 
-<div></div>
+
                     <!-- *******************************  Page 1 Start (Products 1-6) *************************** -->
-
-             <div>
-                <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
-                            class="gutter-shadow hidden shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
-                <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
-                            class="gutter-shadow  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
-
-                <img src="../global assets/Images/products/cotton/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
-                <img src="../global assets/Images/logo.svg" alt="logo"  class="absolute w-[15%] top-[3%] left-[5%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/cotton-image.webp" alt="cottom-image"  class="absolute w-[55%] top-[0%] right-[0%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/cotton-testing-text.svg" alt="cotton-testing-text"  class="absolute w-[40%] top-[10%] left-[4%] z-2"/>
-                <img src="../global assets/Images/products/cotton/our-cotton-solution-text.svg" alt="our cotton solutions"  class="absolute w-[96%] top-[33%] left-[2%] z-2"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[45%] top-[40%] left-[3%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/vegum/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[14%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[50%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[54%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/vegum/vegum-text.svg" alt="vegum"  class="absolute w-[40%] top-[58%] left-[7%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[45%] top-[40%] left-[52%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/compact/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[34%] left-[65%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[50%] left-[56%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[54%] left-[56%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/compact/compact-text.svg" alt="compact"  class="absolute w-[40%] top-[58%] left-[56%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image-2.webp" alt="card background-image"  class="absolute w-[94%]  top-[75%] left-[3%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/electrospan/product-image.webp" alt="Product-image"  class="absolute w-[43%] top-[72%] left-[5%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[78%] left-[56%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[82%] left-[56%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/electrospan/elctrospan-text.svg" alt="electrospan"  class="absolute w-[40%] top-[86%] left-[56%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/page-no.svg" alt="page no"  class="absolute w-[80%] top-[96%] right-[0%] z-3"/>
-
-            </div>
                     <!-- <div class="page">
                         <div class="w-full h-full p-4 sm:p-5 overflow-y-auto box-border">
                             <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 content-start">
@@ -1434,59 +1459,7 @@
                         </div>
                     </div> -->
                     <!-- *******************************  Page 1 End *************************** -->
-
                     <!-- *******************************  Page 2 Start (Products 7-12) *************************** -->
-            <div>
-                <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
-                            class="gutter-shadow  shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
-                <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
-                            class="gutter-shadow hidden  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
-
-                <img src="../global assets/Images/products/cotton/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
-                <img src="../global assets/Images/products/cotton/our-cotton-solution-text-2.svg" alt="our cotton solutions"  class="absolute w-[40%] top-[2%] right-[0%] z-2"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[4%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/auto-trash/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[5%] left-[14%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[19%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[23%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/auto-trash/auto-trash-text.svg" alt="auto trash"  class="absolute w-[40%] top-[27%] left-[7%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[52%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/supreme-trash/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[5%] left-[64%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[19%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[23%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/supreme-trash/supreme-trash-text.svg" alt="compact"  class="absolute w-[40%] top-[27%] left-[55%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[4%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/trash-separator-600/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[14%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"   class="absolute w-[10%] top-[49%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[53%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/trash-separator-600/trash-separator-600-text.svg" alt="vegum"  class="absolute w-[40%] top-[57%] left-[7%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[52%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/trash-separator-400/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[64%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[49%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[53%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/trash-separator-400/trash-separator-400-text.svg" alt="compact"  class="absolute w-[40%] top-[57%] left-[55%] z-3"/> 
-
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[4%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/carry-mic/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[65%] left-[14%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[79%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[83%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/carry-mic/carry-mic-text.svg" alt="vegum"  class="absolute w-[40%] top-[87%] left-[7%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[52%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/digital-fiber-fineness/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[65%] left-[64%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[79%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[83%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/digital-fiber-fineness/digital-fiber-fineness-text.svg" alt="compact"  class="absolute w-[40%] top-[87%] left-[55%] z-3"/> 
-
-
-                <img src="../global assets/Images/products/cotton/page-no-2.svg" alt="page no"  class="absolute w-[80%] top-[96%] left-[0%] z-3"/>
-
-            </div>        
-                    
                     <!-- <div class="page">
                         <div class="w-full h-full p-4 sm:p-5 overflow-y-auto box-border">
                             <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 content-start">
@@ -1590,58 +1563,7 @@
                         </div>
                     </div> -->
                     <!-- *******************************  Page 2 End *************************** -->
-
                     <!-- *******************************  Page 3 Start (Products 13-18) *************************** -->
-            <div>
-                <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
-                            class="gutter-shadow hidden shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
-                <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
-                            class="gutter-shadow  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
-
-                <img src="../global assets/Images/products/cotton/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
-                <img src="../global assets/Images/products/cotton/our-cotton-solution-text-2.svg" alt="our cotton solutions"  class="absolute w-[40%] top-[2%] right-[0%] z-2"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[4%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/fiber-fineness/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[5%] left-[14%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[19%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[23%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/fiber-fineness/fiber-fineness-text.svg" alt="auto trash"  class="absolute w-[40%] top-[27%] left-[7%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[52%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/fiber-bundle/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[5%] left-[64%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[19%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[23%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/fiber-bundle/fiber-bundle-text.svg" alt="compact"  class="absolute w-[40%] top-[27%] left-[55%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[4%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/digital-cellular/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[14%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[49%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[53%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/digital-cellular/digital-cellular-text.svg" alt="vegum"  class="absolute w-[40%] top-[57%] left-[7%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[52%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/moisture-meter-cotton-kapas/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[64%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[49%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[53%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/moisture-meter-cotton-kapas/moisture-meter-cotton-kapas-text.svg" alt="compact"  class="absolute w-[40%] top-[57%] left-[55%] z-3"/> 
-
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[4%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/moisture-meter-cotton-bale/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[65%] left-[14%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[79%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[83%] left-[7%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/moisture-meter-cotton-bale/moisture-meter-cotton-bale-text.svg" alt="vegum"  class="absolute w-[40%] top-[87%] left-[7%] z-3"/> 
-
-                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[52%] z-2"/> 
-                <img src="../global assets/Images/products/cotton/mini-ginning/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[65%] left-[64%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[79%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[83%] left-[55%] z-3"/> 
-                <img src="../global assets/Images/products/cotton/mini-ginning/mini-ginning-text.svg" alt="compact"  class="absolute w-[40%] top-[87%] left-[55%] z-3"/> 
-
-
-                <img src="../global assets/Images/products/cotton/page-no-2.svg" alt="page no"  class="absolute w-[80%] top-[96%] left-[0%] z-3"/>
-
-            </div>
                     <!-- <div class="page">
                         <div class="w-full h-full p-4 sm:p-5 overflow-y-auto box-border">
                             <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 content-start">
@@ -1745,7 +1667,6 @@
                         </div>
                     </div> -->
                     <!-- *******************************  Page 3 End *************************** -->
-
                     <!-- *******************************  Page 4 Start (Products 19-24) *************************** -->
                     <!-- <div class="page">
                         <div class="w-full h-full p-4 sm:p-5 overflow-y-auto box-border">
@@ -1850,7 +1771,6 @@
                         </div>
                     </div> -->
                     <!-- *******************************  Page 4 End ***************************** -->
-
                     <!-- *******************************  Page 5 Start (Products 25-30) *************************** -->
                     <!-- <div class="page">
                         <div class="w-full h-full p-4 sm:p-5 overflow-y-auto box-border">
@@ -1955,7 +1875,6 @@
                         </div>
                     </div> -->
                     <!-- *******************************  Page 5 End ***************************** -->
-
                     <!-- *******************************  Page 6 Start (Products 31-36) *************************** -->
                     <!-- <div class="page">
                         <div class="w-full h-full p-4 sm:p-5 overflow-y-auto box-border">
@@ -2060,8 +1979,7 @@
                         </div>
                     </div> -->
                     <!-- *******************************  Page 6 End ***************************** -->
-
-                    <!-- *******************************  Page 7 Start (Products 37-42) *************************** -->
+                    <!-- *******************************  Page 7 Start *************************** -->
                     <!-- <div class="page">
                         <div class="w-full h-full p-4 sm:p-5 overflow-y-auto box-border">
                             <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 content-start">
@@ -2165,8 +2083,7 @@
                         </div>
                     </div> -->
                     <!-- *******************************  Page 7 End ***************************** -->
-
-                    <!-- *******************************  Page 8 Start (Products 43-47) *************************** -->
+                    <!-- *******************************  Page 8 Start  *************************** -->
                     <!-- <div class="page">
                         <div class="w-full h-full p-4 sm:p-5 overflow-y-auto box-border">
                             <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 content-start">
@@ -2257,6 +2174,308 @@
 
 
 
+
+
+                    <!-- *******************************  Page 6 Start *************************** -->
+                    
+                   <!-- <div>
+                <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
+                            class="gutter-shadow hidden shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
+                <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
+                            class="gutter-shadow  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
+
+                <img src="../global assets/Images/home-page/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
+                <img src="../global assets/Images/home-page/image-1.webp" alt="image"  class="absolute w-[35%] top-[3%] left-[40%] z-2"/> 
+                <img src="../global assets/Images/home-page/image-2.webp" alt="image"  class="absolute w-[47%] top-[12%] left-[9%] z-2"/> 
+                <img src="../global assets/Images/home-page/image-3.webp" alt="image"  class="absolute w-[60%] top-[35%] left-[22%] z-2"/>
+                <img src="../global assets/Images/logo.svg" alt="image"  class="absolute w-[35%] top-[28%] right-[1%] z-2"/> 
+                <img src="../global assets/Images/home-page/The-Guardian-for-Quality-Since-1985.svg" alt="image"  class="absolute w-[25%] top-[41%] right-[6%] z-2"/> 
+                <img src="../global assets/Images/home-page/statex-electronics-text.svg" alt="image"  class="absolute w-[55%] top-[78%] left-[5%] z-2"/> 
+ 
+                   </div> -->
+                    <!-- *******************************  Page 6 End *************************** -->
+
+
+
+                    <!-- *******************************  Page 6 Start *************************** -->
+                    <!-- *******************************  Page 6 End *************************** -->
+                    <!-- *******************************  Page 7 Start *************************** -->
+                      <div>
+                <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
+                            class="gutter-shadow  shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
+                <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
+                            class="gutter-shadow hidden  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
+
+                <img src="../global assets/Images/products/yarn/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
+                <img src="../global assets/Images/products/yarn/our-yarn-solutions.svg" alt="our yarn solutions"  class="absolute w-[40%] top-[2%] right-[0%] z-2"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/mechanical-wrap-block/mechanical-wrap-block-text.svg" alt="auto trash"  class="absolute w-[40%] top-[9%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/mechanical-wrap-block/product-image.webp" alt="Product-image"  class="absolute w-[28%] top-[7%] left-[-3%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[24%] left-[19%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[24%] left-[31%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[13%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/yarn-hairiness/yarn-hairiness-text.svg" alt="compact"  class="absolute w-[40%] top-[16%] left-[52%] z-3"/>                 
+                <img src="../global assets/Images/products/yarn/yarn-hairiness/product-image.webp" alt="Product-image"  class="absolute w-[32%] top-[2%] right-[0%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[31%] left-[53%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[31%] left-[65%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[4%] z-2"/>
+                <img src="../global assets/Images/products/yarn/weetwo-Evenness/weetwo-Evenness-text.svg" alt="vegum"  class="absolute w-[40%] top-[39%] left-[7%] z-3"/>  
+                <img src="../global assets/Images/products/yarn/weetwo-Evenness/product-image.webp" alt="Product-image"  class="absolute w-[31%] top-[40%] left-[-5%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"   class="absolute w-[10%] top-[54%] left-[19%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[54%] left-[31%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[43%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/evennesss-tester/evennesss-tester-text.svg" alt="compact"  class="absolute w-[40%] top-[46%] left-[52%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/evennesss-tester/product-image.webp" alt="Product-image"  class="absolute w-[30%] top-[40%] right-[-7%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[61%] left-[53%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[61%] left-[65%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/statex-csp-table-top/statex-csp-table-top-text.svg" alt="vegum"  class="absolute w-[40%] top-[69%] left-[7%] z-3"/>               
+                <img src="../global assets/Images/products/yarn/statex-csp-table-top/product-image.webp" alt="Product-image"  class="absolute w-[33%] top-[65%] left-[-8%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[84%] left-[19%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[84%] left-[31%] z-3"/> 
+
+                <img src="../global assets/Images/products/yarn/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[73%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/yarn/statex-precision/statex-precision-text.svg" alt="compact"  class="absolute w-[40%] top-[76%] left-[52%] z-3"/>               
+                <img src="../global assets/Images/products/yarn/statex-precision/product-image.webp" alt="Product-image"  class="absolute w-[35%] top-[67%] right-[-5%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[91%] left-[53%] z-3"/> 
+                <img src="../global assets/Images/products/yarn/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[91%] left-[65%] z-3"/> 
+
+
+                <img src="../global assets/Images/products/yarn/page-no.svg" alt="page no"  class="absolute w-[80%] top-[96%] left-[0%] z-3"/>
+
+                    </div>  
+                    <!-- *******************************  Page 7 End *************************** -->
+                    <!-- *******************************  Page 8 Start *************************** -->
+                      <div>
+                <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
+                            class="gutter-shadow hidden shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
+                <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
+                            class="gutter-shadow  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
+
+                <img src="../global assets/Images/products/cotton/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
+                <img src="../global assets/Images/logo.svg" alt="logo"  class="absolute w-[15%] top-[3%] left-[5%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/cotton-image.webp" alt="cottom-image"  class="absolute w-[55%] top-[0%] right-[0%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/cotton-testing-text.svg" alt="cotton-testing-text"  class="absolute w-[40%] top-[10%] left-[4%] z-2"/>
+                <img src="../global assets/Images/products/cotton/our-cotton-solution-text.svg" alt="our cotton solutions"  class="absolute w-[96%] top-[33%] left-[2%] z-2"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[45%] top-[40%] left-[3%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/vegum/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[14%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[50%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[54%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/vegum/vegum-text.svg" alt="vegum"  class="absolute w-[40%] top-[58%] left-[7%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[45%] top-[40%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/compact/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[34%] left-[65%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[50%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[54%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/compact/compact-text.svg" alt="compact"  class="absolute w-[40%] top-[58%] left-[56%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image-2.webp" alt="card background-image"  class="absolute w-[94%]  top-[75%] left-[3%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/electrospan/product-image.webp" alt="Product-image"  class="absolute w-[43%] top-[72%] left-[5%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[78%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[82%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/electrospan/elctrospan-text.svg" alt="electrospan"  class="absolute w-[40%] top-[86%] left-[56%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/page-no.svg" alt="page no"  class="absolute w-[80%] top-[96%] right-[0%] z-3"/>
+
+                     </div>
+                    <!-- *******************************  Page 8 End *************************** -->
+                    <!-- *******************************  Page 9 Start *************************** -->
+                     <div>
+                <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
+                            class="gutter-shadow  shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
+                <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
+                            class="gutter-shadow hidden  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
+
+                <img src="../global assets/Images/products/cotton/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
+                <img src="../global assets/Images/products/cotton/our-cotton-solution-text-2.svg" alt="our cotton solutions"  class="absolute w-[40%] top-[2%] right-[0%] z-2"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/auto-trash/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[5%] left-[14%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[19%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[23%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/auto-trash/auto-trash-text.svg" alt="auto trash"  class="absolute w-[40%] top-[27%] left-[7%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/supreme-trash/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[5%] left-[64%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[19%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[23%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/supreme-trash/supreme-trash-text.svg" alt="compact"  class="absolute w-[40%] top-[27%] left-[55%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/trash-separator-600/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[14%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"   class="absolute w-[10%] top-[49%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[53%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/trash-separator-600/trash-separator-600-text.svg" alt="vegum"  class="absolute w-[40%] top-[57%] left-[7%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/trash-separator-400/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[64%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[49%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[53%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/trash-separator-400/trash-separator-400-text.svg" alt="compact"  class="absolute w-[40%] top-[57%] left-[55%] z-3"/> 
+
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/carry-mic/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[65%] left-[14%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[79%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[83%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/carry-mic/carry-mic-text.svg" alt="vegum"  class="absolute w-[40%] top-[87%] left-[7%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/digital-fiber-fineness/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[65%] left-[64%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[79%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[83%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/digital-fiber-fineness/digital-fiber-fineness-text.svg" alt="compact"  class="absolute w-[40%] top-[87%] left-[55%] z-3"/> 
+
+
+                <img src="../global assets/Images/products/cotton/page-no-2.svg" alt="page no"  class="absolute w-[80%] top-[96%] left-[0%] z-3"/>
+
+                    </div>        
+                    <!-- *******************************  Page 9 End *************************** -->
+                    <!-- *******************************  Page 10 Start *************************** -->
+                     <div>
+                <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
+                            class="gutter-shadow hidden shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
+                <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
+                            class="gutter-shadow  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
+
+                <img src="../global assets/Images/products/cotton/background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
+                <img src="../global assets/Images/products/cotton/our-cotton-solution-text-2.svg" alt="our cotton solutions"  class="absolute w-[40%] top-[2%] right-[0%] z-2"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/fiber-fineness/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[5%] left-[14%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[19%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[23%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/fiber-fineness/fiber-fineness-text.svg" alt="auto trash"  class="absolute w-[40%] top-[27%] left-[7%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[6%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/fiber-bundle/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[5%] left-[64%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[19%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[23%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/fiber-bundle/fiber-bundle-text.svg" alt="compact"  class="absolute w-[40%] top-[27%] left-[55%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/digital-cellular/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[14%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[49%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[53%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/digital-cellular/digital-cellular-text.svg" alt="vegum"  class="absolute w-[40%] top-[57%] left-[7%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[36%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/moisture-meter-cotton-kapas/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[35%] left-[64%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[49%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[53%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/moisture-meter-cotton-kapas/moisture-meter-cotton-kapas-text.svg" alt="compact"  class="absolute w-[40%] top-[57%] left-[55%] z-3"/> 
+
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/moisture-meter-cotton-bale/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[65%] left-[14%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[79%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[83%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/moisture-meter-cotton-bale/moisture-meter-cotton-bale-text.svg" alt="vegum"  class="absolute w-[40%] top-[87%] left-[7%] z-3"/> 
+
+                <img src="../global assets/Images/products/cotton/card-background-image.webp" alt="card background-image"  class="absolute w-[43%] top-[66%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/cotton/mini-ginning/product-image.webp" alt="Product-image"  class="absolute w-[37%] top-[65%] left-[64%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/video-button.svg" alt="video-button"  class="absolute w-[10%] top-[79%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/view-details-button.svg" alt="view-details-button"  class="absolute w-[12%] top-[83%] left-[55%] z-3"/> 
+                <img src="../global assets/Images/products/cotton/mini-ginning/mini-ginning-text.svg" alt="compact"  class="absolute w-[40%] top-[87%] left-[55%] z-3"/> 
+
+
+                <img src="../global assets/Images/products/cotton/page-no-2.svg" alt="page no"  class="absolute w-[80%] top-[96%] left-[0%] z-3"/>
+
+                     </div>
+                    <!-- *******************************  Page 10 End *************************** -->
+                    <!-- *******************************  Page 11 Start *************************** -->
+                    <!-- *******************************  Page 11 End *************************** -->
+                    <!-- *******************************  Page 12 Start *************************** -->
+                    <!-- *******************************  Page 12 End *************************** -->
+
+
+
+
+                    <!-- *******************************  Page 13 Start *************************** -->
+                    <!-- *******************************  Page 13 End *************************** -->
+
+                    <!-- *******************************  Page 13 Start *************************** -->
+                    <div>
+                <img src="../global%20assets/Images/commonThings/left-page-shadow.svg" alt="left-page-shadow"
+                            class="gutter-shadow hidden shadow-left absolute h-[100%] top-[0%] right-[-1%] z-[4]" />
+                <img src="../global%20assets/Images/commonThings/right-page-shadow.svg" alt="right-page-shadow"
+                            class="gutter-shadow  shadow-right absolute h-[100%] top-[0%] left-[-1%] z-[4]" />
+                <img src="../global assets/Images/products/bio-tech/Background-image.webp" alt="background-image"  class="absolute w-[100%] h-[100%] top-0 left-0"/> 
+                <img src="../global assets/Images/logo.svg" alt="logo"  class="absolute w-[15%] top-[3%] left-[5%] z-2"/> 
+                <img src="../global assets/Images/products/bio-tech/biotech-image.webp" alt="biotech-image"  class="absolute w-[51%] top-[4%] right-[0%] z-2"/> 
+                <img src="../global assets/Images/products/bio-tech/bio-tech-instruments-text.svg" alt="bio-tech-instruments-text"  class="absolute w-[35%] top-[10%] left-[4%] z-2"/>
+                <img src="../global assets/Images/products/bio-tech/our-biotech-solutions.svg" alt="our-biotech-solutions"  class="absolute w-[40%] top-[28%] left-[4%] z-2"/> 
+
+                <img src="../global assets/Images/products/bio-tech/Card-background.webp" alt=" card background-image"  class="absolute w-[42%] top-[37%] left-[3%] z-2"/> 
+                <img src="../global assets/Images/products/bio-tech/HT-900/HT-900-text.svg" alt="HT-900"  class="absolute w-[24%] top-[41%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/HT-900/content.svg" alt="content"  class="absolute w-[25%] top-[46%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/HT-900/Product-image.webp" alt="Product-image"  class="absolute w-[34%] top-[33%] left-[25%] z-3"/> 
+                <button type="button" data-product="DNA/RNA EXTRACTOR HT-900 (Fully automatic compact)" data-product-id="44"
+                    class="statex-video-btn absolute w-[10%] top-[55%] left-[7%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="Watch Product Video">
+                    <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+                <button type="button" data-product="DNA/RNA EXTRACTOR HT-900 (Fully automatic compact)" data-product-id="44"
+                    data-svg="../global assets/Images/Popup-images/dna-rna-extractor-ht-900-fully-automatic-compact.svg"
+                    data-pdf="../global assets/PDF-files/dna-rna-extractor-ht-900-fully-automatic-compact.pdf"
+                    class="statex-svg-btn absolute w-[12%] top-[55%] left-[18%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="View Product Details">
+                    <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+
+                <img src="../global assets/Images/products/bio-tech/Card-background.webp" alt=" card background-image"  class="absolute w-[42%] top-[45%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/bio-tech/HT-400/HT-400-text.svg" alt="HT-400"  class="absolute w-[24%] top-[49%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/HT-400/content.svg" alt="content"  class="absolute w-[25%] top-[54%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/HT-400/Product-image.webp" alt="Product-image"  class="absolute w-[29%] top-[45%] left-[73%] z-3"/> 
+                <button type="button" data-product="DNA/RNA EXTRACTOR HT-400 (Semi automatic compact)" data-product-id="45"
+                    class="statex-video-btn absolute w-[10%] top-[63%] left-[56%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="Watch Product Video">
+                    <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+                <button type="button" data-product="DNA/RNA EXTRACTOR HT-400 (Semi automatic compact)" data-product-id="45"
+                    data-svg="../global assets/Images/Popup-images/dna-rna-extractor-ht-400-semi-automatic-compact.svg"
+                    data-pdf="../global assets/PDF-files/dna-rna-extractor-ht-400-semi-automatic-compact.pdf"
+                    class="statex-svg-btn absolute w-[12%] top-[63%] left-[67%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="View Product Details">
+                    <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+
+                <img src="../global assets/Images/products/bio-tech/Card-background.webp" alt=" card background-image"  class="absolute w-[40%] top-[65%] left-[4%] z-2"/> 
+                <img src="../global assets/Images/products/bio-tech/Model-600/Model-600-text.svg" alt="Model-600"  class="absolute w-[24%] top-[69%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/Model-600/content.svg" alt="content"  class="absolute w-[25%] top-[74%] left-[7%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/Model-600/Product-image.webp" alt="Product-image"  class="absolute w-[36%] top-[63%] left-[24%] z-3"/> 
+                <button type="button" data-product="Statex TissueLyser – Model 600 (Bead Beater Instrument)" data-product-id="46"
+                    class="statex-video-btn absolute w-[10%] top-[83%] left-[7%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="Watch Product Video">
+                    <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+                <button type="button" data-product="Statex TissueLyser – Model 600 (Bead Beater Instrument)" data-product-id="46"
+                    data-svg="../global assets/Images/Popup-images/statex-tissuelyser-model-600-bead-beater-instrument.svg"
+                    data-pdf="../global assets/PDF-files/statex-tissuelyser-model-600-bead-beater-instrument.pdf"
+                    class="statex-svg-btn absolute w-[12%] top-[83%] left-[18%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="View Product Details">
+                    <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+
+                <img src="../global assets/Images/products/bio-tech/Card-background.webp" alt=" card background-image"  class="absolute w-[40%] top-[70%] left-[52%] z-2"/> 
+                <img src="../global assets/Images/products/bio-tech/pipetting-96/pipetting-96-text.svg" alt="pipetting-96"  class="absolute w-[24%] top-[74%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/pipetting-96/content.svg" alt="content"  class="absolute w-[25%] top-[79%] left-[56%] z-3"/> 
+                <img src="../global assets/Images/products/bio-tech/pipetting-96/Product-image.webp" alt="Product-image"  class="absolute w-[29%] top-[70%] left-[75%] z-3"/> 
+                <button type="button" data-product="Fully Automatic Pipetting - 96" data-product-id="47"
+                    class="statex-video-btn absolute w-[10%] top-[88%] left-[56%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="Watch Product Video">
+                    <img src="../global assets/Images/products/bio-tech/video-button.svg" alt="video-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+                <button type="button" data-product="Fully Automatic Pipetting - 96" data-product-id="47"
+                    data-svg="../global assets/Images/Popup-images/fully-automatic-pipetting-96.svg"
+                    data-pdf="../global assets/PDF-files/fully-automatic-pipetting-96.pdf"
+                    class="statex-svg-btn absolute w-[12%] top-[88%] left-[67%] z-20 p-0 border-0 bg-transparent cursor-pointer" title="View Product Details">
+                    <img src="../global assets/Images/products/bio-tech/view-details-button.svg" alt="view-details-button" draggable="false" class="w-full h-auto block pointer-events-none"/>
+                </button>
+
+                <img src="../global assets/Images/products/bio-tech/page-no.svg" alt="view-details-button"  class="absolute w-[80%] top-[96%] right-[0%] z-3"/>
+
+                    </div>
+                    <!-- *******************************  Page 13 End *************************** -->
 
 
 
@@ -2475,10 +2694,10 @@
 
         const lower = { width: widthLower, height: heightLower };
 
-        // ðŸ“± MOBILE â€” increase both width & height
+        // Mobile uses the same page proportions as desktop (1450x900 spread -> 725x900 page)
         const mobile = {
-            width: 800,   // 98% screen width
-            height: 570  // 95% screen height
+            width: 1450,
+            height: 900
         };
 
         // choose correct size

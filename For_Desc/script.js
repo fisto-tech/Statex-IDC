@@ -2444,14 +2444,15 @@ function initProductImageModal() {
         const target = e.target;
         if (!target || target.tagName !== 'IMG') return;
 
-        // Ignore UI overlays, drawer links, modal contents, etc.
+        // Ignore UI overlays, drawer links, modal contents, explicit action buttons, etc.
         if (
             target.closest('#mobileTocPanel') ||
             target.closest('#tocNav') ||
             target.closest('#tocNav1') ||
             target.closest('.thumbnail-preview-container') ||
             target.closest('#product-image-modal') ||
-            target.closest('.exp-3d-container')
+            target.closest('.exp-3d-container') ||
+            target.closest('.statex-video-btn, .statex-svg-btn, [data-statex-video], [data-statex-svg]')
         ) {
             return;
         }

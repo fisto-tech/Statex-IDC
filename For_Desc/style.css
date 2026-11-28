@@ -4288,6 +4288,20 @@ a img,
   cursor: pointer !important;
 }
 
+.statex-video-btn,
+.statex-svg-btn,
+[data-statex-video],
+[data-statex-svg] {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  z-index: 20 !important;
+}
+
+.statex-video-btn img,
+.statex-svg-btn img {
+  pointer-events: none !important;
+}
+
 /* ==========================================================================
    PRODUCT IMAGE & SVG LIGHTBOX POPUP MODAL (FULL HEIGHT, SHARP CORNERS, 3 ACTIONS)
    ========================================================================== */
