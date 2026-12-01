@@ -143,5 +143,25 @@
   }
 }
 
+/* Custom Scrollbar for Multi-Page Product Modal */
+#product-modal-wrapper {
+  scrollbar-width: auto;
+  scrollbar-color: #00bcba rgba(15, 23, 42, 0.4);
+}
+#product-modal-wrapper::-webkit-scrollbar {
+  width: 10px;
+}
+#product-modal-wrapper::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+  border-radius: 9999px;
+}
+#product-modal-wrapper::-webkit-scrollbar-thumb {
+  background: #00bcba;
+  border-radius: 9999px;
+}
+#product-modal-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #00a3a1;
+}
+
 
 
