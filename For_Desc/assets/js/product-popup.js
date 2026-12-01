@@ -218,8 +218,42 @@
       }
     }
 
-    if (modalImg.getAttribute('src') !== targetSrc) {
-      modalImg.src = targetSrc;
+    const svgSources = String(targetSrc)
+      .split(',')
+      .map(s => s.trim())
+      .filter(Boolean);
+    const primarySrc = svgSources[0] || DEFAULT_POPUP_SVG;
+
+    if (modalImg.getAttribute('src') !== primarySrc) {
+      modalImg.src = primarySrc;
+    }
+
+    // Remove any previously added extra SVG pages
+    const imgParent = modalImg.parentElement;
+    if (imgParent) {
+      imgParent.querySelectorAll('.product-modal-extra-img').forEach(el => el.remove());
+      if (svgSources.length > 1) {
+        imgParent.style.flexDirection = 'column';
+        imgParent.style.justifyContent = 'flex-start';
+        imgParent.style.alignItems = 'center';
+        imgParent.style.overflowY = 'auto';
+        imgParent.style.maxHeight = '95vh';
+        imgParent.style.gap = '16px';
+      } else {
+        imgParent.style.flexDirection = '';
+        imgParent.style.justifyContent = '';
+        imgParent.style.alignItems = '';
+        imgParent.style.overflowY = '';
+        imgParent.style.maxHeight = '';
+        imgParent.style.gap = '';
+      }
+      for (let i = 1; i < svgSources.length; i++) {
+        const extraImg = document.createElement('img');
+        extraImg.src = svgSources[i];
+        extraImg.alt = modalImg.alt || 'Product Specification';
+        extraImg.className = `${modalImg.className} product-modal-extra-img`;
+        imgParent.appendChild(extraImg);
+      }
     }
 
     const prodName = typeof productNameOrSrc === 'string' && !productNameOrSrc.includes('/') ? productNameOrSrc : 'this product';
